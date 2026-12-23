@@ -25,14 +25,14 @@ jobs:
   security-audit:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v7
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
     - name: Install Rust toolchain
       run: |
         rustup update stable
         rustup default stable
     
     - name: Cache cargo registry
-      uses: actions/cache@v6
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: |
           ~/.cargo/registry
@@ -43,7 +43,7 @@ jobs:
           ${{ runner.os }}-audit-cargo-
     
     - name: Install cargo-binstall
-      uses: cargo-bins/cargo-binstall@v1.30.0
+      uses: cargo-bins/cargo-binstall@61bf47cba4e290bf1ba43faad383b29f44f7e5c6 # v1.30.0
     
     - name: Install cargo-deny
       run: cargo binstall --no-confirm --locked --version ${{ env.CARGO_DENY_VERSION }} cargo-deny
@@ -59,7 +59,7 @@ jobs:
     
     - name: Create issue on failure
       if: failure()
-      uses: actions/github-script@v9
+      uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
       with:
         script: |
           const title = `Security audit failed - ${new Date().toISOString().split('T')[0]}`;
