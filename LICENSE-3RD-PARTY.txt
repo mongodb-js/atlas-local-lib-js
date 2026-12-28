@@ -3286,11 +3286,11 @@ SOFTWARE.
 -----------------------------------------------------------------------------
                         MIT License
         applies to: 
-        - napi-build 2.7.0 (https://github.com/napi-rs/napi-rs)
+        - napi-build 2.8.0 (https://github.com/napi-rs/napi-rs)
         - napi-derive-backend 9.0.0 (https://github.com/napi-rs/napi-rs)
-        - napi-derive 3.8.0 (https://github.com/napi-rs/napi-rs)
+        - napi-derive 3.9.0 (https://github.com/napi-rs/napi-rs)
         - napi-sys 3.4.1 (https://github.com/napi-rs/napi-rs)
-        - napi 3.17.0 (https://github.com/napi-rs/napi-rs)
+        - napi 3.18.0 (https://github.com/napi-rs/napi-rs)
 -----------------------------------------------------------------------------
 
 MIT License
